@@ -14,7 +14,7 @@ export default function Navbar() {
 
       <div className="flex text-white gap-4">
         <Link href="/">Accueil</Link>
-        <Link href="/countries">Pays</Link>
+        <Link href="/pays">Pays</Link>
         <Link href="/podcasts">Podcasts</Link>
         <Link href="/heroes">Héros</Link>
         <Link href="/citations">Citations</Link>

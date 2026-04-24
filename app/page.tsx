@@ -233,7 +233,7 @@ export
       </div>
 
       {/* Podcast 2 */}
-      <div className="bg-white rounded-xl p-6 border  hover:shadow-lg transition-all duration-300">
+      <div className="bg-white rounded-xl p-6 border transition-all duration-300 hover:shadow-lg">
         <div className="flex items-center gap-3 mb-4">
           <div className="w-12 h-12 rounded-lg bg-[#d9a626] flex items-center justify-center shrink-0">
             <Headphones className="h-6 w-6 text-[#251f0f]" />
